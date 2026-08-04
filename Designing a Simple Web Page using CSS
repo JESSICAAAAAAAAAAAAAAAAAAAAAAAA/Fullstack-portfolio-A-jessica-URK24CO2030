@@ -1,0 +1,60 @@
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f4f4f4;
+}
+
+/* Header */
+.header{
+background:darkblue;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* Banner */
+.banner img{
+width:100%;
+height:350px;
+object-fit:cover;
+}
+
+/* About */
+.about{
+padding:20px;
+text-align:justify;
+background:white;
+}
+
+/* Gallery */
+.gallery{
+text-align:center;
+padding:20px;
+}
+
+.gallery img{
+width:30%;
+height:220px;
+display:inline-block;
+margin:5px;
+border-radius:8px;
+}
+
+/* Image Row */
+.image-row{
+text-align:center;
+padding:20px;
+}
+
+.box{
+width:30%;
+display:inline-block;
+position:relative;
+margin:5px;
+}
+
+.box img{
+width:100%;
+height:220px;
+display:block;
+}
