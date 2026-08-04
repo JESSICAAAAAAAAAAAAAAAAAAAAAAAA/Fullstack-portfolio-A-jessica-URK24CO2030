@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karunya Institute of Technology and Sciences</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+<h1>Karunya Institute of Technology and Sciences</h1>
+</div>
+
+<!-- Banner -->
+<div class="banner">
+<img src="images/banner.jpg" alt="Banner">
+</div>
+
+<!-- About -->
+<div class="about">
+<h2>About Us</h2>
+<p>
+Karunya Institute of Technology and Sciences provides quality
+education with modern laboratories, experienced faculty,
+research opportunities, and excellent campus facilities.
+</p>
+</div>
+
+<!-- Gallery -->
+<div class="gallery">
+<img src="images/cse.jpg" alt="CSE">
+<img src="images/library.jpg" alt="Library">
+<img src="images/bio.jpg" alt="Biotech">
+</div>
+
+<!-- Image with Text -->
+<div class="image-row">
+
+<div class="box">
+<img src="images/cse.jpg" alt="CSE">
+<div class="title">CSE</div>
+</div>
+
+<div class="box">
+<img src="images/library.jpg" alt="Library">
+<div class="title">LIBRARY</div>
+</div>
+
+<div class="box">
+<img src="images/bio.jpg" alt="BIOTECH">
+<div class="title">BIOTECH</div>
+</div>
+
+</div>
+
+<!-- Left Text Right Image -->
+<div class="campus">
+
+<div class="left">
+<h2>Campus Life</h2>
+<p>
+Karunya offers an excellent learning environment,
+world-class infrastructure, hostels, sports facilities,
+and student clubs for overall personality development.
+</p>
+</div>
+
+<div class="right">
+<img src="images/campus.jpg" alt="Campus">
+</div>
+
+</div>
+
+<!-- Left Image Right Text -->
+<div class="drone">
+
+<div class="leftimage">
+<img src="images/drone.jpg" alt="Drone">
+</div>
+
+<div class="righttext">
+<h2>Drone Technology</h2>
+<p>
+Drone technology is transforming agriculture by improving
+crop monitoring, irrigation management, and precision farming.
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
